@@ -1,0 +1,21 @@
+# Virtual environment & caches
+venv/
+.cache/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Cloned upstream repo & large model checkpoints
+OpenVoice/
+
+# Personal raw/reference/output audio & speaker embeddings
+raw/
+input/
+output/
+*.wav
+*.pth
+
+# Environment & temp/log files
+.env
+*.log
+*.tmp
